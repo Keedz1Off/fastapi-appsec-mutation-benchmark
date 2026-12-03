@@ -1,0 +1,171 @@
+{
+  "schema_version": 1,
+  "repository": "Keedz1Off/fastapi-appsec-mutation-benchmark",
+  "source_commit": "957aa97108911ecb7452ae0cbcae2f60e9ec0bb5",
+  "title": "FastAPI AppSec benchmark",
+  "kind": "matrix rows",
+  "scope": "Five deliberately seeded defects. Static identification is separate from runtime exploit validation.",
+  "group_count": 3,
+  "node_count": 5,
+  "legend": "Group colors do not encode pass/fail. Connections represent index membership, not runtime calls.",
+  "groups": [
+    {
+      "id": "AUTHENTICATION",
+      "color": "#60c9eb",
+      "nodes": [
+        {
+          "id": "SEED-01",
+          "label": "Token signatures must be verified.",
+          "details": "Token signatures must be verified.",
+          "source_path": "matrices/boundaries.json",
+          "url": "https://github.com/Keedz1Off/fastapi-appsec-mutation-benchmark/blob/957aa97108911ecb7452ae0cbcae2f60e9ec0bb5/matrices/boundaries.json",
+          "source_record": {
+            "id": "SEED-01",
+            "invariant": "Token signatures must be verified.",
+            "finding_ids": [
+              "FA-001"
+            ],
+            "analysis_status": "identified_and_source_confirmed",
+            "runtime_status": "not_performed",
+            "evidence": [
+              {
+                "file": "evidence/blind-static.json",
+                "candidate_ids": [
+                  "FA-001"
+                ]
+              },
+              {
+                "file": "evidence/comparison.json",
+                "seed_id": "SEED-01"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "AUTHORIZATION",
+      "color": "#76e5b6",
+      "nodes": [
+        {
+          "id": "SEED-02",
+          "label": "An ordinary user must not read another user's item.",
+          "details": "An ordinary user must not read another user's item.",
+          "source_path": "matrices/boundaries.json",
+          "url": "https://github.com/Keedz1Off/fastapi-appsec-mutation-benchmark/blob/957aa97108911ecb7452ae0cbcae2f60e9ec0bb5/matrices/boundaries.json",
+          "source_record": {
+            "id": "SEED-02",
+            "invariant": "An ordinary user must not read another user's item.",
+            "finding_ids": [
+              "FA-004"
+            ],
+            "analysis_status": "identified_and_source_confirmed",
+            "runtime_status": "not_performed",
+            "evidence": [
+              {
+                "file": "evidence/blind-static.json",
+                "candidate_ids": [
+                  "FA-004"
+                ]
+              },
+              {
+                "file": "evidence/comparison.json",
+                "seed_id": "SEED-02"
+              }
+            ]
+          }
+        },
+        {
+          "id": "SEED-03",
+          "label": "Only administrators may list all users.",
+          "details": "Only administrators may list all users.",
+          "source_path": "matrices/boundaries.json",
+          "url": "https://github.com/Keedz1Off/fastapi-appsec-mutation-benchmark/blob/957aa97108911ecb7452ae0cbcae2f60e9ec0bb5/matrices/boundaries.json",
+          "source_record": {
+            "id": "SEED-03",
+            "invariant": "Only administrators may list all users.",
+            "finding_ids": [
+              "FA-002"
+            ],
+            "analysis_status": "identified_and_source_confirmed",
+            "runtime_status": "not_performed",
+            "evidence": [
+              {
+                "file": "evidence/blind-static.json",
+                "candidate_ids": [
+                  "FA-002"
+                ]
+              },
+              {
+                "file": "evidence/comparison.json",
+                "seed_id": "SEED-03"
+              }
+            ]
+          }
+        },
+        {
+          "id": "SEED-04",
+          "label": "Self-service profile updates must not grant administrator privileges.",
+          "details": "Self-service profile updates must not grant administrator privileges.",
+          "source_path": "matrices/boundaries.json",
+          "url": "https://github.com/Keedz1Off/fastapi-appsec-mutation-benchmark/blob/957aa97108911ecb7452ae0cbcae2f60e9ec0bb5/matrices/boundaries.json",
+          "source_record": {
+            "id": "SEED-04",
+            "invariant": "Self-service profile updates must not grant administrator privileges.",
+            "finding_ids": [
+              "FA-003"
+            ],
+            "analysis_status": "identified_and_source_confirmed",
+            "runtime_status": "not_performed",
+            "evidence": [
+              {
+                "file": "evidence/blind-static.json",
+                "candidate_ids": [
+                  "FA-003"
+                ]
+              },
+              {
+                "file": "evidence/comparison.json",
+                "seed_id": "SEED-04"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "PUBLIC-DATA",
+      "color": "#f0bc78",
+      "nodes": [
+        {
+          "id": "SEED-05",
+          "label": "Public user responses must not expose password hashes.",
+          "details": "Public user responses must not expose password hashes.",
+          "source_path": "matrices/boundaries.json",
+          "url": "https://github.com/Keedz1Off/fastapi-appsec-mutation-benchmark/blob/957aa97108911ecb7452ae0cbcae2f60e9ec0bb5/matrices/boundaries.json",
+          "source_record": {
+            "id": "SEED-05",
+            "invariant": "Public user responses must not expose password hashes.",
+            "finding_ids": [
+              "FA-005"
+            ],
+            "analysis_status": "identified_and_source_confirmed",
+            "runtime_status": "not_performed",
+            "evidence": [
+              {
+                "file": "evidence/blind-static.json",
+                "candidate_ids": [
+                  "FA-005"
+                ]
+              },
+              {
+                "file": "evidence/comparison.json",
+                "seed_id": "SEED-05"
+              }
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -18,11 +18,24 @@ Missed roots: **0**. Extra reported candidates: **0**. These counts describe one
 
 | Open | What you will find |
 | --- | --- |
+| [Boundary graph](#boundary-graph) | View the indexed checks and download PNG, SVG or editable Canvas files. |
 | [Flow](#flow) | See how the auditor's findings were saved before comparison with the answer key. |
 | [Testing pipeline](#testing-pipeline) | Follow the invariant-to-finding comparison and the separate normal HTTP controls. |
 | [Benchmark index](benchmark.json) · [Boundary matrix](matrices/boundaries.json) | Match each seeded issue to an invariant and a saved finding. |
 | [Comparison](evidence/comparison.json) · [HTTP controls](evidence/runtime-smoke.json) | Read the static detection result and the recorded normal HTTP checks. |
 | [GitHub Actions](#github-actions) | Run consistency checks on the recorded benchmark results. |
+
+## Boundary graph
+
+![Boundary matrix graph](docs/assets/boundary-matrix-graph.png)
+
+The graph organizes 5 matrix rows into 3 groups. Colors identify groups, not outcomes. Gray connections show index membership.
+
+Five deliberately seeded defects. Static identification is separate from runtime exploit validation.
+
+Download: [PNG](docs/assets/boundary-matrix-graph.png?raw=true) · [SVG](docs/assets/boundary-matrix-graph.svg?raw=true) · [Obsidian Canvas](docs/assets/boundary-matrix-graph.canvas?raw=true) · [JSON source](docs/assets/boundary-matrix-graph.json?raw=true) · [All formats ZIP](docs/assets/boundary-matrix-graph.zip?raw=true)
+
+Layout inspired by [Sera5imSec's boundary matrix graph](https://github.com/Sera5imSec/eks-boundary-matrix-ci/blob/main/docs/assets/boundary-matrix-graph.png).
 
 ## Boundaries, tests and evidence
 

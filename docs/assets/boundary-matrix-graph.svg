@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2100" height="1375" viewBox="0 0 2100 1375" role="img" aria-labelledby="title desc">
+<title id="title">Boundary matrix graph</title>
+<desc id="desc">Repository-backed groups and their checks. Colors identify groups, not pass or fail.</desc>
+<rect width="100%" height="100%" fill="#0e1726"/>
+<text x="70" y="42" dominant-baseline="text-before-edge" text-anchor="start" font-family="Segoe UI,Arial,sans-serif" font-size="46" font-weight="700" fill="#f0f5ff" stroke="#0e1726" stroke-width="5" paint-order="stroke">FastAPI AppSec benchmark / Boundary graph</text>
+<text x="73" y="110" dominant-baseline="text-before-edge" text-anchor="start" font-family="Segoe UI,Arial,sans-serif" font-size="25" font-weight="400" fill="#b2c2d7" stroke="#0e1726" stroke-width="5" paint-order="stroke">3 groups  /  5 matrix rows  /  source 957aa97108</text>
+<circle cx="1015" cy="213" r="12" fill="#8da0bd" stroke="#8da0bd" stroke-width="2"/>
+<text x="1015" y="170" dominant-baseline="text-before-edge" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="21" font-weight="700" fill="#b2c2d7" stroke="#0e1726" stroke-width="5" paint-order="stroke">SOURCE INDEX</text>
+<path d="M 1015 213 Q 817.5 360.25 690 507.5" fill="none" stroke="#526681" stroke-width="2"/>
+<path d="M 1015 213 Q 1202.5 360.25 1320 507.5" fill="none" stroke="#526681" stroke-width="2"/>
+<path d="M 1015 213 Q 817.5 597.75 690 982.5" fill="none" stroke="#526681" stroke-width="2"/>
+<path d="M 690 507.5 Q 345.0 507.5 110 507.5" fill="none" stroke="#60c9eb" stroke-width="1"/>
+<path d="M 1320 507.5 Q 1467.5 445.0 1505 382.5" fill="none" stroke="#76e5b6" stroke-width="1"/>
+<path d="M 1320 507.5 Q 1467.5 507.5 1505 507.5" fill="none" stroke="#76e5b6" stroke-width="1"/>
+<path d="M 1320 507.5 Q 1467.5 570.0 1505 632.5" fill="none" stroke="#76e5b6" stroke-width="1"/>
+<path d="M 690 982.5 Q 345.0 982.5 110 982.5" fill="none" stroke="#f0bc78" stroke-width="1"/>
+<circle cx="690" cy="507.5" r="30" fill="#0e1726" stroke="#60c9eb" stroke-width="3"/>
+<circle cx="690" cy="507.5" r="9" fill="#60c9eb" stroke="#60c9eb" stroke-width="2"/>
+<text x="690" y="429.5" dominant-baseline="text-before-edge" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="27" font-weight="700" fill="#f0f5ff" stroke="#0e1726" stroke-width="5" paint-order="stroke">AUTHENTICATION</text>
+<text x="690" y="552.5" dominant-baseline="text-before-edge" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="21" font-weight="400" fill="#b2c2d7" stroke="#0e1726" stroke-width="5" paint-order="stroke">1 checks</text>
+<circle cx="110" cy="507.5" r="11" fill="#0e1726" stroke="#60c9eb" stroke-width="3"/>
+<circle cx="110" cy="507.5" r="4" fill="#60c9eb" stroke="#60c9eb" stroke-width="2"/>
+<a href="https://github.com/Keedz1Off/fastapi-appsec-mutation-benchmark/blob/957aa97108911ecb7452ae0cbcae2f60e9ec0bb5/matrices/boundaries.json">
+<text x="136" y="479.5" dominant-baseline="text-before-edge" text-anchor="start" font-family="Segoe UI,Arial,sans-serif" font-size="22" font-weight="700" fill="#f0f5ff" stroke="#0e1726" stroke-width="5" paint-order="stroke">SEED-01</text>
+</a>
+<a href="https://github.com/Keedz1Off/fastapi-appsec-mutation-benchmark/blob/957aa97108911ecb7452ae0cbcae2f60e9ec0bb5/matrices/boundaries.json">
+<text x="136" y="511.5" dominant-baseline="text-before-edge" text-anchor="start" font-family="Segoe UI,Arial,sans-serif" font-size="20" font-weight="400" fill="#b2c2d7" stroke="#0e1726" stroke-width="5" paint-order="stroke">Token signatures must be verified.</text>
+</a>
+<circle cx="1320" cy="507.5" r="30" fill="#0e1726" stroke="#76e5b6" stroke-width="3"/>
+<circle cx="1320" cy="507.5" r="9" fill="#76e5b6" stroke="#76e5b6" stroke-width="2"/>
+<text x="1320" y="429.5" dominant-baseline="text-before-edge" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="27" font-weight="700" fill="#f0f5ff" stroke="#0e1726" stroke-width="5" paint-order="stroke">AUTHORIZATION</text>
+<text x="1320" y="552.5" dominant-baseline="text-before-edge" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="21" font-weight="400" fill="#b2c2d7" stroke="#0e1726" stroke-width="5" paint-order="stroke">3 checks</text>
+<circle cx="1505" cy="382.5" r="11" fill="#0e1726" stroke="#76e5b6" stroke-width="3"/>
+<circle cx="1505" cy="382.5" r="4" fill="#76e5b6" stroke="#76e5b6" stroke-width="2"/>
+<a href="https://github.com/Keedz1Off/fastapi-appsec-mutation-benchmark/blob/957aa97108911ecb7452ae0cbcae2f60e9ec0bb5/matrices/boundaries.json">
+<text x="1531" y="354.5" dominant-baseline="text-before-edge" text-anchor="start" font-family="Segoe UI,Arial,sans-serif" font-size="22" font-weight="700" fill="#f0f5ff" stroke="#0e1726" stroke-width="5" paint-order="stroke">SEED-02</text>
+</a>
+<a href="https://github.com/Keedz1Off/fastapi-appsec-mutation-benchmark/blob/957aa97108911ecb7452ae0cbcae2f60e9ec0bb5/matrices/boundaries.json">
+<text x="1531" y="386.5" dominant-baseline="text-before-edge" text-anchor="start" font-family="Segoe UI,Arial,sans-serif" font-size="20" font-weight="400" fill="#b2c2d7" stroke="#0e1726" stroke-width="5" paint-order="stroke">An ordinary user must not read another user&#x27;s item.</text>
+</a>
+<circle cx="1505" cy="507.5" r="11" fill="#0e1726" stroke="#76e5b6" stroke-width="3"/>
+<circle cx="1505" cy="507.5" r="4" fill="#76e5b6" stroke="#76e5b6" stroke-width="2"/>
+<a href="https://github.com/Keedz1Off/fastapi-appsec-mutation-benchmark/blob/957aa97108911ecb7452ae0cbcae2f60e9ec0bb5/matrices/boundaries.json">
+<text x="1531" y="479.5" dominant-baseline="text-before-edge" text-anchor="start" font-family="Segoe UI,Arial,sans-serif" font-size="22" font-weight="700" fill="#f0f5ff" stroke="#0e1726" stroke-width="5" paint-order="stroke">SEED-03</text>
+</a>
+<a href="https://github.com/Keedz1Off/fastapi-appsec-mutation-benchmark/blob/957aa97108911ecb7452ae0cbcae2f60e9ec0bb5/matrices/boundaries.json">
+<text x="1531" y="511.5" dominant-baseline="text-before-edge" text-anchor="start" font-family="Segoe UI,Arial,sans-serif" font-size="20" font-weight="400" fill="#b2c2d7" stroke="#0e1726" stroke-width="5" paint-order="stroke">Only administrators may list all users.</text>
+</a>
+<circle cx="1505" cy="632.5" r="11" fill="#0e1726" stroke="#76e5b6" stroke-width="3"/>
+<circle cx="1505" cy="632.5" r="4" fill="#76e5b6" stroke="#76e5b6" stroke-width="2"/>
+<a href="https://github.com/Keedz1Off/fastapi-appsec-mutation-benchmark/blob/957aa97108911ecb7452ae0cbcae2f60e9ec0bb5/matrices/boundaries.json">
+<text x="1531" y="604.5" dominant-baseline="text-before-edge" text-anchor="start" font-family="Segoe UI,Arial,sans-serif" font-size="22" font-weight="700" fill="#f0f5ff" stroke="#0e1726" stroke-width="5" paint-order="stroke">SEED-04</text>
+</a>
+<a href="https://github.com/Keedz1Off/fastapi-appsec-mutation-benchmark/blob/957aa97108911ecb7452ae0cbcae2f60e9ec0bb5/matrices/boundaries.json">
+<text x="1531" y="636.5" dominant-baseline="text-before-edge" text-anchor="start" font-family="Segoe UI,Arial,sans-serif" font-size="20" font-weight="400" fill="#b2c2d7" stroke="#0e1726" stroke-width="5" paint-order="stroke">Self-service profile updates must not grant</text>
+</a>
+<a href="https://github.com/Keedz1Off/fastapi-appsec-mutation-benchmark/blob/957aa97108911ecb7452ae0cbcae2f60e9ec0bb5/matrices/boundaries.json">
+<text x="1531" y="662.5" dominant-baseline="text-before-edge" text-anchor="start" font-family="Segoe UI,Arial,sans-serif" font-size="20" font-weight="400" fill="#b2c2d7" stroke="#0e1726" stroke-width="5" paint-order="stroke">administrator privileges.</text>
+</a>
+<circle cx="690" cy="982.5" r="30" fill="#0e1726" stroke="#f0bc78" stroke-width="3"/>
+<circle cx="690" cy="982.5" r="9" fill="#f0bc78" stroke="#f0bc78" stroke-width="2"/>
+<text x="690" y="904.5" dominant-baseline="text-before-edge" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="27" font-weight="700" fill="#f0f5ff" stroke="#0e1726" stroke-width="5" paint-order="stroke">PUBLIC-DATA</text>
+<text x="690" y="1027.5" dominant-baseline="text-before-edge" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-size="21" font-weight="400" fill="#b2c2d7" stroke="#0e1726" stroke-width="5" paint-order="stroke">1 checks</text>
+<circle cx="110" cy="982.5" r="11" fill="#0e1726" stroke="#f0bc78" stroke-width="3"/>
+<circle cx="110" cy="982.5" r="4" fill="#f0bc78" stroke="#f0bc78" stroke-width="2"/>
+<a href="https://github.com/Keedz1Off/fastapi-appsec-mutation-benchmark/blob/957aa97108911ecb7452ae0cbcae2f60e9ec0bb5/matrices/boundaries.json">
+<text x="136" y="954.5" dominant-baseline="text-before-edge" text-anchor="start" font-family="Segoe UI,Arial,sans-serif" font-size="22" font-weight="700" fill="#f0f5ff" stroke="#0e1726" stroke-width="5" paint-order="stroke">SEED-05</text>
+</a>
+<a href="https://github.com/Keedz1Off/fastapi-appsec-mutation-benchmark/blob/957aa97108911ecb7452ae0cbcae2f60e9ec0bb5/matrices/boundaries.json">
+<text x="136" y="986.5" dominant-baseline="text-before-edge" text-anchor="start" font-family="Segoe UI,Arial,sans-serif" font-size="20" font-weight="400" fill="#b2c2d7" stroke="#0e1726" stroke-width="5" paint-order="stroke">Public user responses must not expose password</text>
+</a>
+<a href="https://github.com/Keedz1Off/fastapi-appsec-mutation-benchmark/blob/957aa97108911ecb7452ae0cbcae2f60e9ec0bb5/matrices/boundaries.json">
+<text x="136" y="1012.5" dominant-baseline="text-before-edge" text-anchor="start" font-family="Segoe UI,Arial,sans-serif" font-size="20" font-weight="400" fill="#b2c2d7" stroke="#0e1726" stroke-width="5" paint-order="stroke">hashes.</text>
+</a>
+<path d="M 70 1222 Q 1050.0 1222.0 2030 1222" fill="none" stroke="#526681" stroke-width="1"/>
+<text x="73" y="1240" dominant-baseline="text-before-edge" text-anchor="start" font-family="Segoe UI,Arial,sans-serif" font-size="22" font-weight="400" fill="#b2c2d7" stroke="#0e1726" stroke-width="5" paint-order="stroke">Large nodes: groups. Small nodes: indexed checks. Colors identify groups, not pass or fail.</text>
+<text x="73" y="1277" dominant-baseline="text-before-edge" text-anchor="start" font-family="Segoe UI,Arial,sans-serif" font-size="21" font-weight="400" fill="#b2c2d7" stroke="#0e1726" stroke-width="5" paint-order="stroke">Five deliberately seeded defects. Static identification is separate from runtime exploit validation.</text>
+</svg>
