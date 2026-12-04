@@ -1,5 +1,9 @@
 # FastAPI AppSec Mutation Benchmark
 
+<!-- matrixbound-navigation -->
+**[Начать с объяснения](GUIDE.md)** · [Читать матрицы без большого JSON](MATRICES.md) · [Основной метод MatrixBound](https://github.com/Keedz1Off/MatrixBound) · [Контекст для ИИ](AI_CONTEXT.md)
+<!-- /matrixbound-navigation -->
+
 **Result: 5/5 deliberately seeded root causes identified by an independent static auditor. Exploit-level HTTP validation was not completed.**
 
 Educational assessment of a local derivative of the [Full Stack FastAPI Template](https://github.com/fastapi/full-stack-fastapi-template/tree/f4bcfaba7c85be3c6332cc74a20819f586dcdbc6). All five defects were intentionally introduced. These are not upstream vulnerability discoveries.
