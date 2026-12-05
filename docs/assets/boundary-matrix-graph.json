@@ -1,17 +1,17 @@
 {
-  "schema_version": 1,
+  "schema_version": 2,
   "repository": "Keedz1Off/fastapi-appsec-mutation-benchmark",
   "source_commit": "957aa97108911ecb7452ae0cbcae2f60e9ec0bb5",
   "title": "FastAPI AppSec benchmark",
   "kind": "matrix rows",
   "scope": "Five deliberately seeded defects. Static identification is separate from runtime exploit validation.",
-  "group_count": 3,
-  "node_count": 5,
-  "legend": "Group colors do not encode pass/fail. Connections represent index membership, not runtime calls.",
+  "view": "rule_scenarios",
+  "presentation_updated": "2026-12-05",
+  "repository_url": "https://github.com/Keedz1Off/fastapi-appsec-mutation-benchmark",
+  "legend": "Green = normal scenario; pink = negative scenario. Kind is independent of outcome. Dashed = planned/not executed. Gray containers = sections.",
   "groups": [
     {
       "id": "AUTHENTICATION",
-      "color": "#60c9eb",
       "nodes": [
         {
           "id": "SEED-01",
@@ -39,13 +39,33 @@
                 "seed_id": "SEED-01"
               }
             ]
-          }
+          },
+          "rule": "Token signatures must be verified.",
+          "outcome": "analysis: identified_and_source_confirmed; runtime: not_performed",
+          "limits": "See original scope and evidence; this is a presentation update.",
+          "scenarios": [
+            {
+              "id": "SEED-01-N",
+              "kind": "normal",
+              "label": "Подписанный действующим ключом JWT",
+              "state": "planned",
+              "expected": "Штатная операция выполняется с соблюдением правила.",
+              "result": "not_run"
+            },
+            {
+              "id": "SEED-01-X",
+              "kind": "negative",
+              "label": "JWT с поддельной подписью",
+              "state": "planned",
+              "expected": "Правило сохраняется; запрещённый эффект не возникает.",
+              "result": "not_run"
+            }
+          ]
         }
       ]
     },
     {
       "id": "AUTHORIZATION",
-      "color": "#76e5b6",
       "nodes": [
         {
           "id": "SEED-02",
@@ -73,7 +93,28 @@
                 "seed_id": "SEED-02"
               }
             ]
-          }
+          },
+          "rule": "An ordinary user must not read another user's item.",
+          "outcome": "analysis: identified_and_source_confirmed; runtime: not_performed",
+          "limits": "See original scope and evidence; this is a presentation update.",
+          "scenarios": [
+            {
+              "id": "SEED-02-N",
+              "kind": "normal",
+              "label": "Чтение собственного item",
+              "state": "planned",
+              "expected": "Штатная операция выполняется с соблюдением правила.",
+              "result": "not_run"
+            },
+            {
+              "id": "SEED-02-X",
+              "kind": "negative",
+              "label": "Чтение чужого item",
+              "state": "planned",
+              "expected": "Правило сохраняется; запрещённый эффект не возникает.",
+              "result": "not_run"
+            }
+          ]
         },
         {
           "id": "SEED-03",
@@ -101,7 +142,28 @@
                 "seed_id": "SEED-03"
               }
             ]
-          }
+          },
+          "rule": "Only administrators may list all users.",
+          "outcome": "analysis: identified_and_source_confirmed; runtime: not_performed",
+          "limits": "See original scope and evidence; this is a presentation update.",
+          "scenarios": [
+            {
+              "id": "SEED-03-N",
+              "kind": "normal",
+              "label": "Администратор запрашивает список пользователей",
+              "state": "planned",
+              "expected": "Штатная операция выполняется с соблюдением правила.",
+              "result": "not_run"
+            },
+            {
+              "id": "SEED-03-X",
+              "kind": "negative",
+              "label": "Обычный пользователь запрашивает общий список",
+              "state": "planned",
+              "expected": "Правило сохраняется; запрещённый эффект не возникает.",
+              "result": "not_run"
+            }
+          ]
         },
         {
           "id": "SEED-04",
@@ -129,13 +191,33 @@
                 "seed_id": "SEED-04"
               }
             ]
-          }
+          },
+          "rule": "Self-service profile updates must not grant administrator privileges.",
+          "outcome": "analysis: identified_and_source_confirmed; runtime: not_performed",
+          "limits": "See original scope and evidence; this is a presentation update.",
+          "scenarios": [
+            {
+              "id": "SEED-04-N",
+              "kind": "normal",
+              "label": "Изменение разрешённых полей своего профиля",
+              "state": "planned",
+              "expected": "Штатная операция выполняется с соблюдением правила.",
+              "result": "not_run"
+            },
+            {
+              "id": "SEED-04-X",
+              "kind": "negative",
+              "label": "Попытка назначить себе admin через профиль",
+              "state": "planned",
+              "expected": "Правило сохраняется; запрещённый эффект не возникает.",
+              "result": "not_run"
+            }
+          ]
         }
       ]
     },
     {
       "id": "PUBLIC-DATA",
-      "color": "#f0bc78",
       "nodes": [
         {
           "id": "SEED-05",
@@ -163,9 +245,33 @@
                 "seed_id": "SEED-05"
               }
             ]
-          }
+          },
+          "rule": "Public user responses must not expose password hashes.",
+          "outcome": "analysis: identified_and_source_confirmed; runtime: not_performed",
+          "limits": "See original scope and evidence; this is a presentation update.",
+          "scenarios": [
+            {
+              "id": "SEED-05-N",
+              "kind": "normal",
+              "label": "Публичный ответ содержит только разрешённые поля",
+              "state": "planned",
+              "expected": "Штатная операция выполняется с соблюдением правила.",
+              "result": "not_run"
+            },
+            {
+              "id": "SEED-05-X",
+              "kind": "negative",
+              "label": "Проверка утечки password hash в ответе",
+              "state": "planned",
+              "expected": "Правило сохраняется; запрещённый эффект не возникает.",
+              "result": "not_run"
+            }
+          ]
         }
       ]
     }
-  ]
+  ],
+  "catalog_sha256": "c2fdf951192fa6365e71f49750b3b714b478c586034b426305173c1bcb258b48",
+  "rule_count": 5,
+  "scenario_view_count": 10
 }

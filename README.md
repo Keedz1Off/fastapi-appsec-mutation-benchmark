@@ -33,7 +33,7 @@ Missed roots: **0**. Extra reported candidates: **0**. These counts describe one
 
 ![Boundary matrix graph](docs/assets/boundary-matrix-graph.png)
 
-The graph organizes 5 matrix rows into 3 groups. Colors identify groups, not outcomes. Gray connections show index membership.
+Green branches are normal scenarios; pink branches are negative scenarios. Colors encode scenario kind, not pass/fail. Dashed / PLANNED branches have no confirmed execution. Outcomes and evidence states are written separately. Sections remain labeled; edges show membership, not runtime calls.
 
 Five deliberately seeded defects. Static identification is separate from runtime exploit validation.
 
@@ -153,3 +153,13 @@ API authorization and invariant-based assessment: [FastAPI mutation benchmark ma
 ### Web3
 
 [Web3 security case collection](https://github.com/Keedz1Off/web3-security-portfolio) and [Voxel Bench SR01](https://github.com/Keedz1Off/voxel-bench-sr01-case-study): smart-contract flows, invariants and author attribution.
+
+<!-- scenario-graph-guide -->
+## Как читать обновлённый граф
+
+Зелёный — обычный сценарий; розовый — отрицательный. Цвет обозначает тип сценария, а не результат. Пунктир / ПЛАН — запуск не подтверждён. Результат и вид подтверждения указаны отдельно; ссылки ведут к исходным строкам и evidence.
+
+[Полный разбор правил и сценариев](GRAPH.md). В Obsidian открой скачанный `.canvas`: узлы можно перемещать без плагинов.
+
+The view may include planned counterparts. Two branches per card do not mean two executed tests; original row counts, measurements and CI scope are unchanged.
+<!-- /scenario-graph-guide -->

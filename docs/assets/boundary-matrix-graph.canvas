@@ -1,151 +1,277 @@
 {
   "nodes": [
     {
-      "id": "index",
+      "id": "ba29297b6c4f8486",
       "type": "text",
-      "x": 875,
-      "y": 168,
-      "width": 280,
-      "height": 100,
-      "text": "# FastAPI AppSec benchmark\nSource snapshot `957aa97108911ecb7452ae0cbcae2f60e9ec0bb5`"
+      "x": 0,
+      "y": -390,
+      "width": 1680,
+      "height": 320,
+      "text": "# FastAPI AppSec benchmark\n\nРаздел → правило → сценарии.\n\n🟢 Обычный сценарий: допустимое действие или штатная работа.\n🩷 Отрицательный: запрещённый ввод, конфликт, отказ или прерывание.\nЦвет — ТИП сценария. Результат и вид подтверждения указаны текстом.\nПЛАН — сценарий предложен, но запуск не подтверждён. ТЕСТ В КОДЕ — наличие теста, не новый запуск.\nКарточки можно двигать; линии показывают принадлежность, а не порядок исполнения."
     },
     {
-      "id": "group-AUTHENTICATION",
+      "id": "2240eae9f8876775",
       "type": "text",
-      "x": 540,
-      "y": 442.5,
-      "width": 300,
-      "height": 125,
-      "color": "1",
-      "text": "## AUTHENTICATION\n1 matrix rows"
+      "x": 20,
+      "y": 180,
+      "width": 510,
+      "height": 420,
+      "text": "## SEED-01\n\nToken signatures must be verified.\n\n**Результат / запись:**\nanalysis: identified_and_source_confirmed; runtime: not_performed\n\n[Исходная строка](https://github.com/Keedz1Off/fastapi-appsec-mutation-benchmark/blob/957aa97108911ecb7452ae0cbcae2f60e9ec0bb5/matrices/boundaries.json)"
     },
     {
-      "id": "case-SEED-01",
+      "id": "14ae601781a8dadc",
       "type": "text",
-      "x": 135,
-      "y": 477.5,
-      "width": 400,
-      "height": 115,
-      "color": "1",
-      "text": "### SEED-01\nToken signatures must be verified.\n\nToken signatures must be verified.\n\n[Source](https://github.com/Keedz1Off/fastapi-appsec-mutation-benchmark/blob/957aa97108911ecb7452ae0cbcae2f60e9ec0bb5/matrices/boundaries.json)"
+      "x": 650,
+      "y": 70,
+      "width": 900,
+      "height": 310,
+      "text": "## ОБЫЧНЫЙ\n**ПЛАН · НЕ ПРОВЕРЕНО**\n\nПодписанный действующим ключом JWT\n\n**Ожидаем:** Штатная операция выполняется с соблюдением правила.\n\n**Результат:** Не запускался; это план проверки.",
+      "color": "#53d9b0"
     },
     {
-      "id": "group-AUTHORIZATION",
+      "id": "5b7ad3d4a21b1036",
       "type": "text",
-      "x": 1170,
-      "y": 442.5,
-      "width": 300,
-      "height": 125,
-      "color": "2",
-      "text": "## AUTHORIZATION\n3 matrix rows"
+      "x": 650,
+      "y": 410,
+      "width": 900,
+      "height": 310,
+      "text": "## ОТРИЦАТЕЛЬНЫЙ\n**ПЛАН · НЕ ПРОВЕРЕНО**\n\nJWT с поддельной подписью\n\n**Ожидаем:** Правило сохраняется; запрещённый эффект не возникает.\n\n**Результат:** Не запускался; это план проверки.",
+      "color": "#ef83ae"
     },
     {
-      "id": "case-SEED-02",
-      "type": "text",
-      "x": 1530,
-      "y": 352.5,
-      "width": 455,
-      "height": 115,
-      "color": "2",
-      "text": "### SEED-02\nAn ordinary user must not read another user's item.\n\nAn ordinary user must not read another user's item.\n\n[Source](https://github.com/Keedz1Off/fastapi-appsec-mutation-benchmark/blob/957aa97108911ecb7452ae0cbcae2f60e9ec0bb5/matrices/boundaries.json)"
+      "id": "73a5211ce39f6a01",
+      "type": "group",
+      "x": -30,
+      "y": -15,
+      "width": 3370,
+      "height": 770,
+      "label": "AUTHENTICATION"
     },
     {
-      "id": "case-SEED-03",
+      "id": "11a04d0eefdd17a4",
       "type": "text",
-      "x": 1530,
-      "y": 477.5,
-      "width": 455,
-      "height": 115,
-      "color": "2",
-      "text": "### SEED-03\nOnly administrators may list all users.\n\nOnly administrators may list all users.\n\n[Source](https://github.com/Keedz1Off/fastapi-appsec-mutation-benchmark/blob/957aa97108911ecb7452ae0cbcae2f60e9ec0bb5/matrices/boundaries.json)"
+      "x": 20,
+      "y": 1020,
+      "width": 510,
+      "height": 420,
+      "text": "## SEED-02\n\nAn ordinary user must not read another user's item.\n\n**Результат / запись:**\nanalysis: identified_and_source_confirmed; runtime: not_performed\n\n[Исходная строка](https://github.com/Keedz1Off/fastapi-appsec-mutation-benchmark/blob/957aa97108911ecb7452ae0cbcae2f60e9ec0bb5/matrices/boundaries.json)"
     },
     {
-      "id": "case-SEED-04",
+      "id": "6ee946c87ae03a0d",
       "type": "text",
-      "x": 1530,
-      "y": 602.5,
-      "width": 455,
-      "height": 115,
-      "color": "2",
-      "text": "### SEED-04\nSelf-service profile updates must not grant administrator privileges.\n\nSelf-service profile updates must not grant administrator privileges.\n\n[Source](https://github.com/Keedz1Off/fastapi-appsec-mutation-benchmark/blob/957aa97108911ecb7452ae0cbcae2f60e9ec0bb5/matrices/boundaries.json)"
+      "x": 650,
+      "y": 910,
+      "width": 900,
+      "height": 310,
+      "text": "## ОБЫЧНЫЙ\n**ПЛАН · НЕ ПРОВЕРЕНО**\n\nЧтение собственного item\n\n**Ожидаем:** Штатная операция выполняется с соблюдением правила.\n\n**Результат:** Не запускался; это план проверки.",
+      "color": "#53d9b0"
     },
     {
-      "id": "group-PUBLIC-DATA",
+      "id": "f6df63ba458316be",
       "type": "text",
-      "x": 540,
-      "y": 917.5,
-      "width": 300,
-      "height": 125,
-      "color": "3",
-      "text": "## PUBLIC-DATA\n1 matrix rows"
+      "x": 650,
+      "y": 1250,
+      "width": 900,
+      "height": 310,
+      "text": "## ОТРИЦАТЕЛЬНЫЙ\n**ПЛАН · НЕ ПРОВЕРЕНО**\n\nЧтение чужого item\n\n**Ожидаем:** Правило сохраняется; запрещённый эффект не возникает.\n\n**Результат:** Не запускался; это план проверки.",
+      "color": "#ef83ae"
     },
     {
-      "id": "case-SEED-05",
+      "id": "8e0295b3258bff7d",
       "type": "text",
-      "x": 135,
-      "y": 952.5,
-      "width": 400,
-      "height": 115,
-      "color": "3",
-      "text": "### SEED-05\nPublic user responses must not expose password hashes.\n\nPublic user responses must not expose password hashes.\n\n[Source](https://github.com/Keedz1Off/fastapi-appsec-mutation-benchmark/blob/957aa97108911ecb7452ae0cbcae2f60e9ec0bb5/matrices/boundaries.json)"
+      "x": 1740,
+      "y": 1020,
+      "width": 510,
+      "height": 420,
+      "text": "## SEED-03\n\nOnly administrators may list all users.\n\n**Результат / запись:**\nanalysis: identified_and_source_confirmed; runtime: not_performed\n\n[Исходная строка](https://github.com/Keedz1Off/fastapi-appsec-mutation-benchmark/blob/957aa97108911ecb7452ae0cbcae2f60e9ec0bb5/matrices/boundaries.json)"
+    },
+    {
+      "id": "187354f9c0e5face",
+      "type": "text",
+      "x": 2370,
+      "y": 910,
+      "width": 900,
+      "height": 310,
+      "text": "## ОБЫЧНЫЙ\n**ПЛАН · НЕ ПРОВЕРЕНО**\n\nАдминистратор запрашивает список пользователей\n\n**Ожидаем:** Штатная операция выполняется с соблюдением правила.\n\n**Результат:** Не запускался; это план проверки.",
+      "color": "#53d9b0"
+    },
+    {
+      "id": "3d897ec49b62188d",
+      "type": "text",
+      "x": 2370,
+      "y": 1250,
+      "width": 900,
+      "height": 310,
+      "text": "## ОТРИЦАТЕЛЬНЫЙ\n**ПЛАН · НЕ ПРОВЕРЕНО**\n\nОбычный пользователь запрашивает общий список\n\n**Ожидаем:** Правило сохраняется; запрещённый эффект не возникает.\n\n**Результат:** Не запускался; это план проверки.",
+      "color": "#ef83ae"
+    },
+    {
+      "id": "9652fc72840bce46",
+      "type": "text",
+      "x": 20,
+      "y": 1760,
+      "width": 510,
+      "height": 420,
+      "text": "## SEED-04\n\nSelf-service profile updates must not grant administrator privileges.\n\n**Результат / запись:**\nanalysis: identified_and_source_confirmed; runtime: not_performed\n\n[Исходная строка](https://github.com/Keedz1Off/fastapi-appsec-mutation-benchmark/blob/957aa97108911ecb7452ae0cbcae2f60e9ec0bb5/matrices/boundaries.json)"
+    },
+    {
+      "id": "10f434239c1e8e7b",
+      "type": "text",
+      "x": 650,
+      "y": 1650,
+      "width": 900,
+      "height": 310,
+      "text": "## ОБЫЧНЫЙ\n**ПЛАН · НЕ ПРОВЕРЕНО**\n\nИзменение разрешённых полей своего профиля\n\n**Ожидаем:** Штатная операция выполняется с соблюдением правила.\n\n**Результат:** Не запускался; это план проверки.",
+      "color": "#53d9b0"
+    },
+    {
+      "id": "0ac5dce21b2b5298",
+      "type": "text",
+      "x": 650,
+      "y": 1990,
+      "width": 900,
+      "height": 310,
+      "text": "## ОТРИЦАТЕЛЬНЫЙ\n**ПЛАН · НЕ ПРОВЕРЕНО**\n\nПопытка назначить себе admin через профиль\n\n**Ожидаем:** Правило сохраняется; запрещённый эффект не возникает.\n\n**Результат:** Не запускался; это план проверки.",
+      "color": "#ef83ae"
+    },
+    {
+      "id": "2d7af9d17becd692",
+      "type": "group",
+      "x": -30,
+      "y": 825,
+      "width": 3370,
+      "height": 1510,
+      "label": "AUTHORIZATION"
+    },
+    {
+      "id": "4c4433348a678f2a",
+      "type": "text",
+      "x": 20,
+      "y": 2600,
+      "width": 510,
+      "height": 420,
+      "text": "## SEED-05\n\nPublic user responses must not expose password hashes.\n\n**Результат / запись:**\nanalysis: identified_and_source_confirmed; runtime: not_performed\n\n[Исходная строка](https://github.com/Keedz1Off/fastapi-appsec-mutation-benchmark/blob/957aa97108911ecb7452ae0cbcae2f60e9ec0bb5/matrices/boundaries.json)"
+    },
+    {
+      "id": "495ded1af1a91ae5",
+      "type": "text",
+      "x": 650,
+      "y": 2490,
+      "width": 900,
+      "height": 310,
+      "text": "## ОБЫЧНЫЙ\n**ПЛАН · НЕ ПРОВЕРЕНО**\n\nПубличный ответ содержит только разрешённые поля\n\n**Ожидаем:** Штатная операция выполняется с соблюдением правила.\n\n**Результат:** Не запускался; это план проверки.",
+      "color": "#53d9b0"
+    },
+    {
+      "id": "38fab569afbca3c6",
+      "type": "text",
+      "x": 650,
+      "y": 2830,
+      "width": 900,
+      "height": 310,
+      "text": "## ОТРИЦАТЕЛЬНЫЙ\n**ПЛАН · НЕ ПРОВЕРЕНО**\n\nПроверка утечки password hash в ответе\n\n**Ожидаем:** Правило сохраняется; запрещённый эффект не возникает.\n\n**Результат:** Не запускался; это план проверки.",
+      "color": "#ef83ae"
+    },
+    {
+      "id": "7e4938dc2a046c26",
+      "type": "group",
+      "x": -30,
+      "y": 2405,
+      "width": 3370,
+      "height": 770,
+      "label": "PUBLIC-DATA"
     }
   ],
   "edges": [
     {
-      "id": "index-group-AUTHENTICATION",
-      "fromNode": "index",
-      "fromSide": "bottom",
-      "toNode": "group-AUTHENTICATION",
-      "toSide": "top"
-    },
-    {
-      "id": "group-AUTHENTICATION-case-SEED-01",
-      "fromNode": "group-AUTHENTICATION",
-      "fromSide": "left",
-      "toNode": "case-SEED-01",
-      "toSide": "left"
-    },
-    {
-      "id": "index-group-AUTHORIZATION",
-      "fromNode": "index",
-      "fromSide": "bottom",
-      "toNode": "group-AUTHORIZATION",
-      "toSide": "top"
-    },
-    {
-      "id": "group-AUTHORIZATION-case-SEED-02",
-      "fromNode": "group-AUTHORIZATION",
+      "id": "6f7a30625e85ea25",
+      "fromNode": "2240eae9f8876775",
       "fromSide": "right",
-      "toNode": "case-SEED-02",
-      "toSide": "left"
+      "toNode": "14ae601781a8dadc",
+      "toSide": "left",
+      "toEnd": "none",
+      "color": "#53d9b0"
     },
     {
-      "id": "group-AUTHORIZATION-case-SEED-03",
-      "fromNode": "group-AUTHORIZATION",
+      "id": "1ede2ba0f8f7dafc",
+      "fromNode": "2240eae9f8876775",
       "fromSide": "right",
-      "toNode": "case-SEED-03",
-      "toSide": "left"
+      "toNode": "5b7ad3d4a21b1036",
+      "toSide": "left",
+      "toEnd": "none",
+      "color": "#ef83ae"
     },
     {
-      "id": "group-AUTHORIZATION-case-SEED-04",
-      "fromNode": "group-AUTHORIZATION",
+      "id": "e1eaa6a50160efdd",
+      "fromNode": "11a04d0eefdd17a4",
       "fromSide": "right",
-      "toNode": "case-SEED-04",
-      "toSide": "left"
+      "toNode": "6ee946c87ae03a0d",
+      "toSide": "left",
+      "toEnd": "none",
+      "color": "#53d9b0"
     },
     {
-      "id": "index-group-PUBLIC-DATA",
-      "fromNode": "index",
-      "fromSide": "bottom",
-      "toNode": "group-PUBLIC-DATA",
-      "toSide": "top"
+      "id": "d51515e976a4c163",
+      "fromNode": "11a04d0eefdd17a4",
+      "fromSide": "right",
+      "toNode": "f6df63ba458316be",
+      "toSide": "left",
+      "toEnd": "none",
+      "color": "#ef83ae"
     },
     {
-      "id": "group-PUBLIC-DATA-case-SEED-05",
-      "fromNode": "group-PUBLIC-DATA",
-      "fromSide": "left",
-      "toNode": "case-SEED-05",
-      "toSide": "left"
+      "id": "4d7768e533fef59b",
+      "fromNode": "8e0295b3258bff7d",
+      "fromSide": "right",
+      "toNode": "187354f9c0e5face",
+      "toSide": "left",
+      "toEnd": "none",
+      "color": "#53d9b0"
+    },
+    {
+      "id": "f5ab19d419aebc3a",
+      "fromNode": "8e0295b3258bff7d",
+      "fromSide": "right",
+      "toNode": "3d897ec49b62188d",
+      "toSide": "left",
+      "toEnd": "none",
+      "color": "#ef83ae"
+    },
+    {
+      "id": "0390aa520a5e2e14",
+      "fromNode": "9652fc72840bce46",
+      "fromSide": "right",
+      "toNode": "10f434239c1e8e7b",
+      "toSide": "left",
+      "toEnd": "none",
+      "color": "#53d9b0"
+    },
+    {
+      "id": "38ec726bc5c95be2",
+      "fromNode": "9652fc72840bce46",
+      "fromSide": "right",
+      "toNode": "0ac5dce21b2b5298",
+      "toSide": "left",
+      "toEnd": "none",
+      "color": "#ef83ae"
+    },
+    {
+      "id": "366a7822e89f46e7",
+      "fromNode": "4c4433348a678f2a",
+      "fromSide": "right",
+      "toNode": "495ded1af1a91ae5",
+      "toSide": "left",
+      "toEnd": "none",
+      "color": "#53d9b0"
+    },
+    {
+      "id": "e0aa80ede44c2582",
+      "fromNode": "4c4433348a678f2a",
+      "fromSide": "right",
+      "toNode": "38fab569afbca3c6",
+      "toSide": "left",
+      "toEnd": "none",
+      "color": "#ef83ae"
     }
   ]
 }
