@@ -6,9 +6,9 @@
   "kind": "matrix rows",
   "scope": "Five deliberately seeded defects. Static identification is separate from runtime exploit validation.",
   "view": "rule_scenarios",
-  "presentation_updated": "2026-12-05",
+  "presentation_updated": "2026-12-06",
   "repository_url": "https://github.com/Keedz1Off/fastapi-appsec-mutation-benchmark",
-  "legend": "Green = normal scenario; pink = negative scenario. Kind is independent of outcome. Dashed = planned/not executed. Gray containers = sections.",
+  "legend": "Green = normal scenario; pink = negative scenario. Kind is independent of outcome. Dashed = planned/unconfirmed. Thin links group related catalog entries.",
   "groups": [
     {
       "id": "AUTHENTICATION",
@@ -47,17 +47,17 @@
             {
               "id": "SEED-01-N",
               "kind": "normal",
-              "label": "Подписанный действующим ключом JWT",
+              "label": "JWT signed with a valid key",
               "state": "planned",
-              "expected": "Штатная операция выполняется с соблюдением правила.",
+              "expected": "Normal operation follows the rule.",
               "result": "not_run"
             },
             {
               "id": "SEED-01-X",
               "kind": "negative",
-              "label": "JWT с поддельной подписью",
+              "label": "JWT with a forged signature",
               "state": "planned",
-              "expected": "Правило сохраняется; запрещённый эффект не возникает.",
+              "expected": "The rule holds; no forbidden effect occurs.",
               "result": "not_run"
             }
           ]
@@ -101,17 +101,17 @@
             {
               "id": "SEED-02-N",
               "kind": "normal",
-              "label": "Чтение собственного item",
+              "label": "Read an owned item",
               "state": "planned",
-              "expected": "Штатная операция выполняется с соблюдением правила.",
+              "expected": "Normal operation follows the rule.",
               "result": "not_run"
             },
             {
               "id": "SEED-02-X",
               "kind": "negative",
-              "label": "Чтение чужого item",
+              "label": "Read another user's item",
               "state": "planned",
-              "expected": "Правило сохраняется; запрещённый эффект не возникает.",
+              "expected": "The rule holds; no forbidden effect occurs.",
               "result": "not_run"
             }
           ]
@@ -150,17 +150,17 @@
             {
               "id": "SEED-03-N",
               "kind": "normal",
-              "label": "Администратор запрашивает список пользователей",
+              "label": "Administrator requests the user list",
               "state": "planned",
-              "expected": "Штатная операция выполняется с соблюдением правила.",
+              "expected": "Normal operation follows the rule.",
               "result": "not_run"
             },
             {
               "id": "SEED-03-X",
               "kind": "negative",
-              "label": "Обычный пользователь запрашивает общий список",
+              "label": "Regular user requests the full list",
               "state": "planned",
-              "expected": "Правило сохраняется; запрещённый эффект не возникает.",
+              "expected": "The rule holds; no forbidden effect occurs.",
               "result": "not_run"
             }
           ]
@@ -199,17 +199,17 @@
             {
               "id": "SEED-04-N",
               "kind": "normal",
-              "label": "Изменение разрешённых полей своего профиля",
+              "label": "Update allowed fields in own profile",
               "state": "planned",
-              "expected": "Штатная операция выполняется с соблюдением правила.",
+              "expected": "Normal operation follows the rule.",
               "result": "not_run"
             },
             {
               "id": "SEED-04-X",
               "kind": "negative",
-              "label": "Попытка назначить себе admin через профиль",
+              "label": "Attempt to self-assign admin through the profile",
               "state": "planned",
-              "expected": "Правило сохраняется; запрещённый эффект не возникает.",
+              "expected": "The rule holds; no forbidden effect occurs.",
               "result": "not_run"
             }
           ]
@@ -253,17 +253,17 @@
             {
               "id": "SEED-05-N",
               "kind": "normal",
-              "label": "Публичный ответ содержит только разрешённые поля",
+              "label": "Public response contains only allowed fields",
               "state": "planned",
-              "expected": "Штатная операция выполняется с соблюдением правила.",
+              "expected": "Normal operation follows the rule.",
               "result": "not_run"
             },
             {
               "id": "SEED-05-X",
               "kind": "negative",
-              "label": "Проверка утечки password hash в ответе",
+              "label": "Check response for a leaked password hash",
               "state": "planned",
-              "expected": "Правило сохраняется; запрещённый эффект не возникает.",
+              "expected": "The rule holds; no forbidden effect occurs.",
               "result": "not_run"
             }
           ]
@@ -271,7 +271,8 @@
       ]
     }
   ],
-  "catalog_sha256": "c2fdf951192fa6365e71f49750b3b714b478c586034b426305173c1bcb258b48",
+  "presentation_language": "en",
+  "catalog_sha256": "8f3eda15528db50ca84bfcc402e414ace38b34da6f7390a9d8604f826d28445c",
   "rule_count": 5,
   "scenario_view_count": 10
 }
